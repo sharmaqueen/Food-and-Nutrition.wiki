@@ -1,7 +1,7 @@
 Welcome to the Food-and-Nutrition wiki!
 <HTML>
 <HEAD>
-<TITLE>
+<TITLE> Food & Nutrition
 </TITLE>
 </HEAD>
 <BODY bgcolor ="Aqua" link ="red" alink ="pink" vlink ="green">
